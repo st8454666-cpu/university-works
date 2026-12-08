@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №5 — Реалізація макета з Figma (Nexcent)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/lab5.css">
+</head>
+<body>
+
+    <!-- Фіксований елемент із посиланням на відкритий темплейт Figma (position: fixed) -->
+    <a href="https://www.figma.com/community/file/1222060007934600841" target="_blank" rel="noopener noreferrer" class="figma-fixed-badge" title="Відкрити оригінальний макет у Figma Community">
+        <span class="figma-dot">🎨</span>
+        <span>Figma Template (Desktop + Mobile) ↗</span>
+    </a>
+
+    <!-- Верхня панель навігації (Header) -->
+    <header class="nx-header">
+        <div class="nx-container nx-nav-wrapper">
+            <a href="lab5.html" class="nx-logo">
+                <span class="nx-logo-mark">▲</span>
+                <span class="nx-logo-text">Nexcent</span>
+            </a>
+
+            <nav class="nx-nav">
+                <a href="#home" class="active">Home</a>
+                <a href="#features">Service</a>
+                <a href="#stats">Feature</a>
+                <a href="#cta">Product</a>
+                <a href="../index.html" class="nx-site-return">← На головну сайту</a>
+            </nav>
+
+            <div class="nx-auth-btns">
+                <a href="#cta" class="nx-btn-text">Login</a>
+                <a href="#cta" class="nx-btn-primary">Sign up</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO-СЕКЦІЯ -->
+        <section id="home" class="nx-hero">
+            <div class="nx-container nx-hero-grid">
+                <div class="nx-hero-content">
+                    <h1>Lessons and insights <br><span>from 8 years</span></h1>
+                    <p>Where to grow your business as a photographer: site or social media?</p>
+                    <a href="#features" class="nx-btn-primary nx-btn-lg">Register</a>
+                </div>
+
+                <!-- Ілюстрація правого блоку Hero -->
+                <div class="nx-hero-illustration">
+                    <div class="mockup-window">
+                        <div class="mockup-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-code-lines">
+                                <div class="line w-80 green"></div>
+                                <div class="line w-60"></div>
+                                <div class="line w-90"></div>
+                                <div class="line w-50 green"></div>
+                            </div>
+                            <div class="mockup-chart">
+                                <div class="bar h-40"></div>
+                                <div class="bar h-70"></div>
+                                <div class="bar h-55"></div>
+                                <div class="bar h-95 active"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦІЯ КЛІЄНТІВ (Our Clients) -->
+        <section class="nx-clients">
+            <div class="nx-container">
+                <h2 class="nx-section-title">Our Clients</h2>
+                <p class="nx-section-subtitle">We have been working with some Fortune 500+ clients</p>
+                <div class="nx-logos-row">
+                    <div class="client-logo">❖ Logoipsum</div>
+                    <div class="client-logo">◈ BrandWave</div>
+                    <div class="client-logo">✦ HyperCore</div>
+                    <div class="client-logo">⬢ ApexStudio</div>
+                    <div class="client-logo">◉ CloudSync</div>
+                    <div class="client-logo">▲ VeloTech</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦІЯ ПЕРЕВАГ (Manage your entire community) -->
+        <section id="features" class="nx-features">
+            <div class="nx-container">
+                <h2 class="nx-section-title">Manage your entire community <br>in a single system</h2>
+                <p class="nx-section-subtitle">Who is Nexcent suitable for?</p>
+
+                <div class="nx-cards-grid">
+                    <article class="nx-feature-card">
+                        <div class="nx-icon-box">👥</div>
+                        <h3>Membership Organisations</h3>
+                        <p>Our membership management software provides full automation of membership renewals and payments.</p>
+                    </article>
+
+                    <article class="nx-feature-card">
+                        <div class="nx-icon-box">🏛️</div>
+                        <h3>National Associations</h3>
+                        <p>Our membership management software provides full automation of membership renewals and payments.</p>
+                    </article>
+
+                    <article class="nx-feature-card">
+                        <div class="nx-icon-box">🤝</div>
+                        <h3>Clubs And Groups</h3>
+                        <p>Our membership management software provides full automation of membership renewals and payments.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦІЯ СТАТИСТИКИ (Helping a local business) -->
+        <section id="stats" class="nx-stats">
+            <div class="nx-container nx-stats-grid">
+                <div class="nx-stats-text">
+                    <h2>Helping a local <br><span>business reinvent itself</span></h2>
+                    <p>We reached here with our hard work and dedication</p>
+                </div>
+
+                <div class="nx-stats-numbers">
+                    <div class="stat-item">
+                        <span class="stat-icon">👤</span>
+                        <div>
+                            <strong>2,245,341</strong>
+                            <span>Members</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-icon">🎯</span>
+                        <div>
+                            <strong>46,328</strong>
+                            <span>Clubs</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-icon">📅</span>
+                        <div>
+                            <strong>828,867</strong>
+                            <span>Event Bookings</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-icon">💳</span>
+                        <div>
+                            <strong>1,926,436</strong>
+                            <span>Payments</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦІЯ ЗАКЛИКУ ДО ДІЇ (CTA) -->
+        <section id="cta" class="nx-cta">
+            <div class="nx-container">
+                <h2>Pellentesque suscipit <br>fringilla libero eu.</h2>
+                <a href="#home" class="nx-btn-primary nx-btn-lg">Get a Demo →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="nx-footer">
+        <div class="nx-container nx-footer-grid">
+            <div class="nx-footer-brand">
+                <div class="nx-logo light">
+                    <span class="nx-logo-mark">▲</span>
+                    <span class="nx-logo-text">Nexcent</span>
+                </div>
+                <p>Copyright © 2026 Nexcent ltd. <br>Виконав: Максименко Ярослав (КІД-42)</p>
+            </div>
+
+            <div class="nx-footer-links">
+                <h4>Company</h4>
+                <a href="#home">About us</a>
+                <a href="#features">Blog</a>
+                <a href="#stats">Contact us</a>
+                <a href="#cta">Pricing</a>
+            </div>
+
+            <div class="nx-footer-links">
+                <h4>Support</h4>
+                <a href="#home">Help center</a>
+                <a href="#features">Terms of service</a>
+                <a href="#stats">Legal</a>
+                <a href="#cta">Privacy policy</a>
+            </div>
+
+            <div class="nx-footer-subscribe">
+                <h4>Stay up to date</h4>
+                <form class="nx-sub-form" action="#">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" title="Send">➤</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
