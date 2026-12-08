@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №2 — Основи CSS (Стилізація форми)</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Практична робота №2: Основи CSS</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">← Повернутися на головну</a></li>
+                    <li><a href="../index.html#practicals">Всі практичні роботи</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Стилізована форма реєстрації</h2>
+            <p class="form-note">Виконано стилізацію веб-форми з Лабораторної роботи №1 із застосуванням фону, відступів, заокруглених кутів, тіней, позиціонування та CSS-переходів.</p>
+
+            <!-- Стилізована форма з ЛР №1 -->
+            <form action="https://webhook.site/ВСТАВТЕ-СВІЙ-УНІКАЛЬНИЙ-КОД-ТУТ" method="POST" class="styled-form">
+                
+                <!-- Елемент з абсолютним позиціонуванням всередині форми -->
+                <span class="form-badge">CSS3 Styled</span>
+
+                <h3 class="form-title">Реєстрація студента</h3>
+
+                <div class="styled-group">
+                    <label for="first_name">Ім'я користувача *:</label>
+                    <input type="text" id="first_name" name="first_name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="styled-group">
+                    <label for="last_name">Прізвище користувача *:</label>
+                    <input type="text" id="last_name" name="last_name" placeholder="Введіть ваше прізвище" required>
+                </div>
+
+                <div class="styled-group">
+                    <label for="email">Адреса електронної пошти *:</label>
+                    <input type="email" id="email" name="email" placeholder="y.maksymenko@gmail.com" required>
+                </div>
+
+                <div class="styled-group">
+                    <label for="password">Пароль *:</label>
+                    <input type="password" id="password" name="password" placeholder="Мінімум 6 символів" minlength="6" required>
+                </div>
+
+                <div class="styled-group">
+                    <label for="confirm_password">Підтвердження паролю *:</label>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Повторіть пароль" minlength="6" required>
+                </div>
+
+                <div class="styled-group">
+                    <label for="birth_date">Дата народження:</label>
+                    <input type="date" id="birth_date" name="birth_date">
+                </div>
+
+                <div class="styled-group">
+                    <label for="gender">Стать:</label>
+                    <select id="gender" name="gender">
+                        <option value="">-- Оберіть стать --</option>
+                        <option value="male">Чоловіча</option>
+                        <option value="female">Жіноча</option>
+                        <option value="other">Інша / Не бажаю вказувати</option>
+                    </select>
+                </div>
+
+                <div class="styled-group">
+                    <input type="submit" value="Створити акаунт" class="styled-btn">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Максименко Ярослав (Група КІД-42) | Практична робота №2</p>
+        </div>
+    </footer>
+
+</body>
+</html>
