@@ -1,0 +1,89 @@
+@use '../variables' as *;
+
+.hero {
+    background-color: $color-bg-light;
+    padding: $spacing-xl 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+        gap: $spacing-lg;
+    }
+
+    &__title {
+        font-size: 3rem;
+        font-weight: 700;
+        line-height: 1.15;
+        color: $color-dark;
+        margin-bottom: $spacing-sm;
+    }
+
+    &__title-accent {
+        display: block;
+        color: $color-primary;
+    }
+
+    &__description {
+        color: $color-text-muted;
+        margin-bottom: $spacing-md;
+        max-width: 520px;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: $spacing-sm;
+        flex-wrap: wrap;
+    }
+}
+
+.code-card {
+    background-color: $color-dark;
+    color: $color-white;
+    border-radius: $radius-md;
+    box-shadow: $shadow-elevated;
+    overflow: hidden;
+
+    &__header {
+        background-color: #1c2529;
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    &__dot {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+
+        &--red { background-color: #ef5350; }
+        &--yellow { background-color: #ffca28; }
+        &--green { background-color: #66bb6a; }
+    }
+
+    &__filename {
+        margin-left: auto;
+        font-family: $font-family-mono;
+        font-size: 0.8rem;
+        color: #90a4ae;
+    }
+
+    &__body {
+        padding: $spacing-md;
+        font-family: $font-family-mono;
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    &__var {
+        color: #81c784;
+    }
+
+    &__line {
+        &--comment {
+            color: #78909c;
+            margin-top: 8px;
+        }
+    }
+}
