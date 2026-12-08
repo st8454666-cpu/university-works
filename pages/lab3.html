@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 — Копія головної сторінки YouTube (Flexbox)</title>
+    <link rel="stylesheet" href="../css/lab3.css">
+</head>
+<body>
+
+    <!-- Верхня шапка YouTube (Flexbox) -->
+    <header class="yt-header">
+        <div class="yt-header-left">
+            <button class="yt-icon-btn" title="Меню">☰</button>
+            <a href="lab3.html" class="yt-logo">
+                <span class="yt-logo-icon">▶</span>
+                <span class="yt-logo-text">YouTube</span>
+            </a>
+        </div>
+
+        <div class="yt-header-center">
+            <form class="yt-search-form" action="#">
+                <input type="text" placeholder="Пошук" class="yt-search-input">
+                <button type="submit" class="yt-search-btn" title="Пошук">🔍</button>
+            </form>
+            <button class="yt-mic-btn" title="Голосовий пошук">🎤</button>
+        </div>
+
+        <div class="yt-header-right">
+            <a href="../index.html" class="yt-back-link">← На головну сайту</a>
+            <button class="yt-icon-btn" title="Створити відео">📹</button>
+            <button class="yt-icon-btn" title="Сповіщення">🔔</button>
+            <div class="yt-avatar" title="Максименко Ярослав">ЯМ</div>
+        </div>
+    </header>
+
+    <!-- Основний контейнер (Бокове меню + Контент) на Flexbox -->
+    <div class="yt-main-wrapper">
+        
+        <!-- Ліве бокове меню (Sidebar) -->
+        <aside class="yt-sidebar">
+            <nav class="yt-nav-group">
+                <a href="#" class="yt-nav-item active">
+                    <span class="yt-nav-icon">🏠</span>
+                    <span>Головна</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">⚡</span>
+                    <span>Shorts</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">📺</span>
+                    <span>Підписки</span>
+                </a>
+            </nav>
+
+            <hr class="yt-divider">
+
+            <nav class="yt-nav-group">
+                <div class="yt-nav-title">Ви &gt;</div>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">🕒</span>
+                    <span>Історія</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">📋</span>
+                    <span>Плейлисти</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">⏰</span>
+                    <span>Переглянути пізніше</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">👍</span>
+                    <span>Відео, які сподобалися</span>
+                </a>
+            </nav>
+
+            <hr class="yt-divider">
+
+            <nav class="yt-nav-group">
+                <div class="yt-nav-title">Навігатор</div>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">🔥</span>
+                    <span>Популярне</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">🎵</span>
+                    <span>Музика</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">🎮</span>
+                    <span>Відеоігри</span>
+                </a>
+                <a href="#" class="yt-nav-item">
+                    <span class="yt-nav-icon">📰</span>
+                    <span>Новини</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Права частина: Панель тегів + Сітка відео -->
+        <main class="yt-content">
+            
+            <!-- Панель фільтрів-категорій (Flexbox) -->
+            <div class="yt-chips-bar">
+                <button class="yt-chip active">Усі</button>
+                <button class="yt-chip">Веб-розробка</button>
+                <button class="yt-chip">CSS Flexbox</button>
+                <button class="yt-chip">JavaScript</button>
+                <button class="yt-chip">Музика</button>
+                <button class="yt-chip">Ігри</button>
+                <button class="yt-chip">Прямі трансляції</button>
+                <button class="yt-chip">Новини</button>
+                <button class="yt-chip">Нещодавно завантажені</button>
+            </div>
+
+            <!-- Сітка відеокарток (Flexbox з flex-wrap: wrap) -->
+            <section class="yt-videos-grid">
+                
+                <!-- Картка 1 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-1">
+                        <span class="yt-duration">14:25</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-blue">WD</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">CSS Flexbox за 15 хвилин — Повний розбір властивостей для початківців</h3>
+                            <p class="yt-channel-name">WebDev Україна ✓</p>
+                            <p class="yt-video-meta">48 тис. переглядів • 2 дні тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 2 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-2">
+                        <span class="yt-duration">28:10</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-green">JS</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Як створити сучасний веб-сайт з нуля на HTML5 та CSS3</h3>
+                            <p class="yt-channel-name">Frontend Практика ✓</p>
+                            <p class="yt-video-meta">112 тис. переглядів • 1 тиждень тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 3 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-3">
+                        <span class="yt-duration">1:45:00</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-purple">LF</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Lo-Fi Beats для програмування, навчання та концентрації</h3>
+                            <p class="yt-channel-name">Code &amp; Chill Music</p>
+                            <p class="yt-video-meta">890 тис. переглядів • 3 місяці тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 4 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-4">
+                        <span class="yt-duration">19:42</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-orange">GH</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Git та GitHub для студентів: коміти, гілки та GitHub Pages</h3>
+                            <p class="yt-channel-name">IT Академія ✓</p>
+                            <p class="yt-video-meta">34 тис. переглядів • 5 днів тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 5 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-5">
+                        <span class="yt-duration">11:08</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-red">UI</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">10 помилок у верстці інтерфейсів, яких припускаються новачки</h3>
+                            <p class="yt-channel-name">Design &amp; Code</p>
+                            <p class="yt-video-meta">67 тис. переглядів • 2 тижні тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 6 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-6">
+                        <span class="yt-duration">42:15</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-teal">CS</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Алгоритми та структури даних: візуалізація складних концепцій</h3>
+                            <p class="yt-channel-name">Computer Science UA ✓</p>
+                            <p class="yt-video-meta">95 тис. переглядів • 1 місяць тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 7 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-7">
+                        <span class="yt-duration">08:54</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-indigo">VS</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Топ розширень для VS Code, які прискорять написання HTML та CSS</h3>
+                            <p class="yt-channel-name">DevTools Огляд</p>
+                            <p class="yt-video-meta">21 тис. переглядів • 4 дні тому</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Картка 8 -->
+                <article class="yt-video-card">
+                    <div class="yt-thumbnail thumb-8">
+                        <span class="yt-duration">33:20</span>
+                    </div>
+                    <div class="yt-video-info">
+                        <div class="yt-channel-avatar c-pink">UX</div>
+                        <div class="yt-video-details">
+                            <h3 class="yt-video-title">Адаптивний веб-дизайн: як зробити сайт зручним на будь-якому екрані</h3>
+                            <p class="yt-channel-name">Майстерня Верстки ✓</p>
+                            <p class="yt-video-meta">53 тис. переглядів • 3 тижні тому</p>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
