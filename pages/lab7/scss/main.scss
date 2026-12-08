@@ -1,0 +1,88 @@
+@use 'variables' as *;
+@use 'blocks/header';
+@use 'blocks/hero';
+@use 'blocks/features';
+@use 'blocks/footer';
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.page {
+    font-family: $font-family-base;
+    font-size: $font-size-base;
+    line-height: $line-height-base;
+    color: $color-text-main;
+    background-color: $color-white;
+}
+
+.container {
+    max-width: $container-max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+}
+
+// Блок: button
+.button {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px 20px;
+    border-radius: $radius-sm;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all $transition-base;
+
+    &--primary {
+        background-color: $color-primary;
+        color: $color-white;
+
+        &:hover {
+            background-color: $color-primary-hover;
+        }
+    }
+
+    &--secondary {
+        background-color: $color-white;
+        color: $color-dark;
+        border-color: $color-border;
+
+        &:hover {
+            border-color: $color-primary;
+            color: $color-primary;
+        }
+    }
+
+    &--outline {
+        background-color: $color-primary-soft;
+        color: $color-primary-hover;
+
+        &:hover {
+            background-color: $color-primary;
+            color: $color-white;
+        }
+    }
+
+    &--large {
+        padding: 14px 30px;
+        font-size: 1rem;
+    }
+}
+
+// Блок: badge
+.badge {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: $spacing-sm;
+
+    &--accent {
+        background-color: $color-primary-soft;
+        color: $color-primary-hover;
+    }
+}
