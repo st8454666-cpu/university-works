@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №1 — Розклад занять на місяць</title>
+    <!-- Зверніть увагу на "../", оскільки файл лежить у папці pages -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Практична робота №1</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">← Повернутися на головну</a></li>
+                    <li><a href="../index.html#practicals">Всі практичні роботи</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Розклад занять групи ІПЗ-21 на Грудень 2026</h2>
+            <p class="schedule-note">Примітка: розклад на місяць сформовано з урахуванням чергування тижнів (1-й та 3-й тиждень — чисельник; 2-й та 4-й тиждень — знаменник).</p>
+
+            <div class="table-responsive">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>День тижня</th>
+                            <th>№ пари / Час</th>
+                            <th>1-й та 3-й тиждень (Чисельник)</th>
+                            <th>2-й та 4-й тиждень (Знаменник)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Понеділок -->
+                        <tr>
+                            <td rowspan="3" class="day-col">Понеділок</td>
+                            <td class="time-col">1 пара<br><span>08:30 – 09:50</span></td>
+                            <td>
+                                <strong>Веб-технології та веб-дизайн</strong> (Лекція)<br>
+                                <small>Викл. Коваленко О.В. | Ауд. 305</small>
+                            </td>
+                            <td>
+                                <strong>Веб-технології та веб-дизайн</strong> (Практика)<br>
+                                <small>Викл. Коваленко О.В. | Ауд. 412</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2 пара<br><span>10:05 – 11:25</span></td>
+                            <td colspan="2" class="both-weeks">
+                                <strong>Об'єктно-орієнтоване програмування</strong> (Лекція)<br>
+                                <small>Викл. Сидоренко І.М. | Ауд. 201 (щотижня)</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">3 пара<br><span>11:40 – 13:00</span></td>
+                            <td>
+                                <strong>Вища математика</strong> (Практика)<br>
+                                <small>Викл. Мельник Т.П. | Ауд. 114</small>
+                            </td>
+                            <td class="empty-slot">— Вікно —</td>
+                        </tr>
+
+                        <!-- Вівторок -->
+                        <tr>
+                            <td rowspan="2" class="day-col">Вівторок</td>
+                            <td class="time-col">1 пара<br><span>08:30 – 09:50</span></td>
+                            <td colspan="2" class="both-weeks">
+                                <strong>Іноземна мова за професійним спрямуванням</strong> (Практика)<br>
+                                <small>Викл. Бондаренко Н.С. | Ауд. 310 (щотижня)</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2 пара<br><span>10:05 – 11:25</span></td>
+                            <td>
+                                <strong>Бази даних</strong> (Лекція)<br>
+                                <small>Викл. Ткаченко В.А. | Ауд. 204</small>
+                            </td>
+                            <td>
+                                <strong>Бази даних</strong> (Лабораторна)<br>
+                                <small>Викл. Ткаченко В.А. | Ауд. 415</small>
+                            </td>
+                        </tr>
+
+                        <!-- Середа -->
+                        <tr>
+                            <td rowspan="2" class="day-col">Середа</td>
+                            <td class="time-col">2 пара<br><span>10:05 – 11:25</span></td>
+                            <td>
+                                <strong>Алгоритми та структури даних</strong> (Лекція)<br>
+                                <small>Викл. Шевченко Д.О. | Ауд. 108</small>
+                            </td>
+                            <td>
+                                <strong>Алгоритми та структури даних</strong> (Лабораторна)<br>
+                                <small>Викл. Шевченко Д.О. | Ауд. 410</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">3 пара<br><span>11:40 – 13:00</span></td>
+                            <td colspan="2" class="both-weeks">
+                                <strong>Фізичне виховання</strong> (Практика)<br>
+                                <small>Спорткомплекс (щотижня)</small>
+                            </td>
+                        </tr>
+
+                        <!-- Четвер -->
+                        <tr>
+                            <td rowspan="2" class="day-col">Четвер</td>
+                            <td class="time-col">1 пара<br><span>08:30 – 09:50</span></td>
+                            <td class="empty-slot">— Вікно —</td>
+                            <td>
+                                <strong>Операційні системи</strong> (Лекція)<br>
+                                <small>Викл. Кравчук Р.В. | Ауд. 205</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2 пара<br><span>10:05 – 11:25</span></td>
+                            <td colspan="2" class="both-weeks">
+                                <strong>Операційні системи</strong> (Лабораторна)<br>
+                                <small>Викл. Кравчук Р.В. | Ауд. 418 (щотижня)</small>
+                            </td>
+                        </tr>
+
+                        <!-- П'ятниця -->
+                        <tr>
+                            <td rowspan="2" class="day-col">П'ятниця</td>
+                            <td class="time-col">1 пара<br><span>08:30 – 09:50</span></td>
+                            <td>
+                                <strong>Дискретна математика</strong> (Лекція)<br>
+                                <small>Викл. Мороз О.І. | Ауд. 102</small>
+                            </td>
+                            <td>
+                                <strong>Дискретна математика</strong> (Практика)<br>
+                                <small>Викл. Мороз О.І. | Ауд. 116</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">2 пара<br><span>10:05 – 11:25</span></td>
+                            <td colspan="2" class="both-weeks">
+                                <strong>Кураторська година / Самостійна робота</strong><br>
+                                <small>Онлайн / Ауд. 305</small>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Особистий веб-сайт студента | Практична робота №1</p>
+        </div>
+    </footer>
+
+</body>
+</html>
