@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №6 — BEM та препроцесор SCSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page">
+
+    <!-- Блок: header -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <span class="logo__mark">▲</span>
+                <span class="logo__text">Nexcent</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link nav__link--active">Головна</a></li>
+                    <li class="nav__item"><a href="#features" class="nav__link">Сервіси</a></li>
+                    <li class="nav__item"><a href="#stats" class="nav__link">Статистика</a></li>
+                    <li class="nav__item"><a href="#cta" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="../../index.html" class="button button--outline">← На сайт</a>
+                <a href="#cta" class="button button--primary">Реєстрація</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Блок: hero -->
+        <section id="hero" class="hero">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="badge badge--accent">BEM + SCSS Architecture</span>
+                    <h1 class="hero__title">
+                        Уроки та інсайти <span class="hero__title-accent">за 8 років досвіду</span>
+                    </h1>
+                    <p class="hero__description">
+                        Де краще розвивати власний проєкт або портфоліо: на персональному веб-сайті чи в соціальних мережах? Створюйте масштабовані інтерфейси за методологією BEM.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#features" class="button button--primary button--large">Розпочати</a>
+                        <a href="#stats" class="button button--secondary button--large">Детальніше</a>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="code-card">
+                        <div class="code-card__header">
+                            <span class="code-card__dot code-card__dot--red"></span>
+                            <span class="code-card__dot code-card__dot--yellow"></span>
+                            <span class="code-card__dot code-card__dot--green"></span>
+                            <span class="code-card__filename">_variables.scss</span>
+                        </div>
+                        <div class="code-card__body">
+                            <p class="code-card__line"><span class="code-card__var">$color-primary</span>: #4CAF4F;</p>
+                            <p class="code-card__line"><span class="code-card__var">$color-dark</span>: #263238;</p>
+                            <p class="code-card__line"><span class="code-card__var">$radius-base</span>: 8px;</p>
+                            <p class="code-card__line code-card__line--comment">// Ізольована BEM-структура</p>
+                            <p class="code-card__line">.card__title--highlighted { ... }</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: features -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-head__title">Керуйте всією спільнотою в єдиній системі</h2>
+                    <p class="section-head__subtitle">Для кого найкраще підходить архітектура Nexcent?</p>
+                </div>
+
+                <div class="features__grid">
+                    <article class="card">
+                        <div class="card__icon-box">👥</div>
+                        <h3 class="card__title">Членські організації</h3>
+                        <p class="card__text">Повна автоматизація реєстрації учасників, управління підписками та регулярними платежами.</p>
+                    </article>
+
+                    <article class="card card--highlighted">
+                        <div class="card__icon-box card__icon-box--accent">🏛️</div>
+                        <h3 class="card__title">Національні асоціації</h3>
+                        <p class="card__text">Гнучка модульна система контролю доступу та аналітики для великих об'єднань.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card__icon-box">🤝</div>
+                        <h3 class="card__title">Клуби та групи</h3>
+                        <p class="card__text">Зручна організація заходів, розкладу зустрічей та комунікації всередині команд.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: stats -->
+        <section id="stats" class="stats">
+            <div class="container stats__grid">
+                <div class="stats__info">
+                    <h2 class="stats__title">Допомагаємо локальному <span class="stats__title-accent">бізнесу оновлюватися</span></h2>
+                    <p class="stats__subtitle">Ми досягли цих показників завдяки наполегливій праці та чистій архітектурі коду.</p>
+                </div>
+
+                <div class="stats__list">
+                    <div class="stat-box">
+                        <span class="stat-box__icon">👤</span>
+                        <div class="stat-box__data">
+                            <strong class="stat-box__value">2,245,341</strong>
+                            <span class="stat-box__label">Учасників</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-box">
+                        <span class="stat-box__icon">🎯</span>
+                        <div class="stat-box__data">
+                            <strong class="stat-box__value">46,328</strong>
+                            <span class="stat-box__label">Клубів</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-box">
+                        <span class="stat-box__icon">📅</span>
+                        <div class="stat-box__data">
+                            <strong class="stat-box__value">828,867</strong>
+                            <span class="stat-box__label">Бронювань подій</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-box">
+                        <span class="stat-box__icon">💳</span>
+                        <div class="stat-box__data">
+                            <strong class="stat-box__value">1,926,436</strong>
+                            <span class="stat-box__label">Платежів</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок: cta -->
+        <section id="cta" class="cta">
+            <div class="container cta__inner">
+                <h2 class="cta__title">Готові протестувати сучасний підхід до верстки?</h2>
+                <a href="#hero" class="button button--primary button--large">Отримати демо →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Блок: footer -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__brand">
+                <div class="logo logo--light">
+                    <span class="logo__mark">▲</span>
+                    <span class="logo__text">Nexcent</span>
+                </div>
+                <p class="footer__copy">© 2026 Максименко Ярослав (Група КІД-42)<br>Лабораторна робота №6: BEM &amp; SCSS</p>
+            </div>
+
+            <div class="footer__column">
+                <h4 class="footer__heading">Навігація</h4>
+                <ul class="footer__list">
+                    <li class="footer__item"><a href="#hero" class="footer__link">Головна</a></li>
+                    <li class="footer__item"><a href="#features" class="footer__link">Сервіси</a></li>
+                    <li class="footer__item"><a href="#stats" class="footer__link">Статистика</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__column">
+                <h4 class="footer__heading">Технології</h4>
+                <ul class="footer__list">
+                    <li class="footer__item"><span class="footer__text">Методологія BEM</span></li>
+                    <li class="footer__item"><span class="footer__text">Препроцесор SCSS</span></li>
+                    <li class="footer__item"><span class="footer__text">Ізольовані стилі</span></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
