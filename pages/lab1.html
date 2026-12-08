@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №1 — Форма реєстрації</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Лабораторна робота №1</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">← Повернутися на головну</a></li>
+                    <li><a href="../index.html#labs">Всі лабораторні заняття</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Форма реєстрації користувача</h2>
+            <p class="form-note">Поля, позначені зірочкою (*), є обов'язковими для заповнення.</p>
+
+            <!-- Вставте своє унікальне посилання з webhook.site в атрибут action -->
+            <form action="https://webhook.site/ВСТАВТЕ-СВІЙ-УНІКАЛЬНИЙ-КОД-ТУТ" method="POST" class="registration-form">
+                
+                <div class="form-group">
+                    <label for="first_name">Ім'я користувача *:</label>
+                    <input type="text" id="first_name" name="first_name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="last_name">Прізвище користувача *:</label>
+                    <input type="text" id="last_name" name="last_name" placeholder="Введіть ваше прізвище" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Адреса електронної пошти *:</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль *:</label>
+                    <input type="password" id="password" name="password" placeholder="Введіть надійний пароль" minlength="6" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm_password">Підтвердження паролю *:</label>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Повторіть пароль" minlength="6" required>
+                </div>
+
+                <!-- Додаткові поля за вибором -->
+                <div class="form-group">
+                    <label for="birth_date">Дата народження:</label>
+                    <input type="date" id="birth_date" name="birth_date">
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Стать:</label>
+                    <select id="gender" name="gender">
+                        <option value="">-- Оберіть стать --</option>
+                        <option value="male">Чоловіча</option>
+                        <option value="female">Жіноча</option>
+                        <option value="other">Інша / Не бажаю вказувати</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="submit" value="Зареєструватися" class="btn-submit">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Максименко Ярослав (Група КІД-42) | Лабораторна робота №1</p>
+        </div>
+    </footer>
+
+</body>
+</html>
