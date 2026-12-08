@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — Weekly Plan (CSS Grid)</title>
+    <!-- Підключення кастомних шрифтів з Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/lab4.css">
+</head>
+<body>
+
+    <header class="top-nav">
+        <div class="top-nav-inner">
+            <h1>Лабораторна робота №4: Тижневий планер (CSS Grid)</h1>
+            <a href="../index.html" class="back-btn">← На головну сайту</a>
+        </div>
+    </header>
+
+    <main class="planner-workspace">
+        <!-- Аркуш планера на CSS Grid -->
+        <div class="planner-sheet">
+            
+            <!-- ВЕРХНЯ ШАПКА ПЛАНЕРА -->
+            <div class="planner-header">
+                <div class="planner-title">WEEKLY PLAN</div>
+                
+                <div class="header-field">
+                    <label for="week-of">WEEK OF</label>
+                    <input type="text" id="week-of" placeholder="08.12 - 14.12">
+                </div>
+
+                <div class="header-field">
+                    <label for="healthy-habit">HEALTHY HABIT</label>
+                    <input type="text" id="healthy-habit" placeholder="Пити 2л води щодня">
+                </div>
+
+                <div class="header-checks">
+                    <label class="check-row">
+                        <span>ROCKED IT</span>
+                        <input type="checkbox">
+                    </label>
+                    <label class="check-row">
+                        <span>ROOM FOR IMPROVEMENT</span>
+                        <input type="checkbox">
+                    </label>
+                </div>
+            </div>
+
+            <!-- ОСНОВНА СІТКА ПЛАНЕРА (Ліва колонка TO DO + 7 днів тижня) -->
+            <div class="planner-grid">
+                
+                <!-- ЛІВА КОЛОНКА: TO DO -->
+                <aside class="todo-column">
+                    <div class="todo-header-label">TO DO</div>
+
+                    <!-- TOP 3 GOALS -->
+                    <div class="todo-section">
+                        <h3 class="section-label">TOP 3 GOALS</h3>
+                        <div class="todo-item">
+                            <input type="checkbox">
+                            <input type="text" placeholder="Ціль 1...">
+                        </div>
+                        <div class="todo-item">
+                            <input type="checkbox">
+                            <input type="text" placeholder="Ціль 2...">
+                        </div>
+                        <div class="todo-item">
+                            <input type="checkbox">
+                            <input type="text" placeholder="Ціль 3...">
+                        </div>
+                    </div>
+
+                    <!-- EVERYTHING ELSE -->
+                    <div class="todo-section">
+                        <h3 class="section-label">EVERYTHING ELSE</h3>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                    </div>
+
+                    <!-- NEXT WEEK -->
+                    <div class="todo-section">
+                        <h3 class="section-label">NEXT WEEK</h3>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                        <div class="todo-item"><input type="checkbox"><input type="text"></div>
+                    </div>
+                </aside>
+
+                <!-- ДЕНЬ 1: MONDAY -->
+                <section class="day-card day-mon">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>MONDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Запланувати завдання на понеділок..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 2: TUESDAY -->
+                <section class="day-card day-tue">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>TUESDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Запланувати завдання на вівторок..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 3: WEDNESDAY -->
+                <section class="day-card day-wed">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>WEDNESDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Запланувати завдання на середу..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 4: THURSDAY -->
+                <section class="day-card day-thu">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>THURSDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Запланувати завдання на четвер..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 5: FRIDAY -->
+                <section class="day-card day-fri">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>FRIDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Запланувати завдання на п'ятницю..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 6: SATURDAY -->
+                <section class="day-card day-sat">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>SATURDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Плани на суботу..."></textarea>
+                </section>
+
+                <!-- ДЕНЬ 7: SUNDAY -->
+                <section class="day-card day-sun">
+                    <div class="day-header">
+                        <span class="triangle">▼</span>
+                        <h2>SUNDAY</h2>
+                        <input type="checkbox" title="Виконано">
+                    </div>
+                    <textarea class="day-notes" placeholder="Плани на неділю..."></textarea>
+                </section>
+
+            </div>
+
+            <!-- Нижня декоративна смуга аркуша -->
+            <div class="planner-bottom-bar"></div>
+        </div>
+    </main>
+
+</body>
+</html>
