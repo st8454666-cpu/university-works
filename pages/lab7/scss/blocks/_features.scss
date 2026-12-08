@@ -1,0 +1,142 @@
+@use '../variables' as *;
+
+.section-head {
+    text-align: center;
+    margin-bottom: $spacing-lg;
+
+    &__title {
+        font-size: 2.1rem;
+        font-weight: 700;
+        color: $color-dark;
+        margin-bottom: 8px;
+    }
+
+    &__subtitle {
+        color: $color-text-muted;
+    }
+}
+
+.features {
+    padding: $spacing-xl 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: $spacing-md;
+    }
+}
+
+.card {
+    background-color: $color-white;
+    padding: 32px 24px;
+    border-radius: $radius-md;
+    border: 1px solid $color-border;
+    box-shadow: $shadow-card;
+    text-align: center;
+    transition: transform $transition-base;
+
+    &:hover {
+        transform: translateY(-4px);
+    }
+
+    &--highlighted {
+        border-color: $color-primary;
+        background-color: #fafdfb;
+    }
+
+    &__icon-box {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 16px auto;
+        background-color: $color-primary-soft;
+        border-radius: 16px 4px 16px 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.6rem;
+
+        &--accent {
+            background-color: $color-primary;
+            color: $color-white;
+        }
+    }
+
+    &__title {
+        font-size: 1.35rem;
+        color: $color-dark;
+        margin-bottom: 10px;
+    }
+
+    &__text {
+        font-size: 0.9rem;
+        color: $color-text-muted;
+    }
+}
+
+.stats {
+    background-color: $color-bg-light;
+    padding: $spacing-xl 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: $spacing-lg;
+    }
+
+    &__title {
+        font-size: 2.1rem;
+        color: $color-dark;
+        line-height: 1.2;
+        margin-bottom: $spacing-sm;
+    }
+
+    &__title-accent {
+        display: block;
+        color: $color-primary;
+    }
+
+    &__subtitle {
+        color: $color-text-muted;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: $spacing-md;
+    }
+}
+
+.stat-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    &__icon {
+        font-size: 1.9rem;
+    }
+
+    &__value {
+        display: block;
+        font-size: 1.5rem;
+        color: $color-dark;
+        line-height: 1.2;
+    }
+
+    &__label {
+        font-size: 0.88rem;
+        color: $color-text-muted;
+    }
+}
+
+.cta {
+    padding: $spacing-lg 0;
+    text-align: center;
+    border-top: 1px solid $color-border;
+
+    &__title {
+        font-size: 2.25rem;
+        color: $color-dark;
+        margin-bottom: $spacing-md;
+    }
+}
