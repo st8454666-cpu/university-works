@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лабораторна робота №5 — Реалізація макета з Figma (Nexcent)</title>
+    <title>Лабораторна робота №5 (Адаптивна версія) — Nexcent (Figma)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -11,13 +11,13 @@
 </head>
 <body>
 
-    <!-- Фіксований елемент із посиланням на відкритий темплейт Figma (position: fixed) -->
+    <!-- Фіксований елемент із посиланням на темплейт Figma -->
     <a href="https://www.figma.com/community/file/1222060007934600841" target="_blank" rel="noopener noreferrer" class="figma-fixed-badge" title="Відкрити оригінальний макет у Figma Community">
         <span class="figma-dot">🎨</span>
-        <span>Figma Template (Desktop + Mobile) ↗</span>
+        <span class="figma-text">Figma Template ↗</span>
     </a>
 
-    <!-- Верхня панель навігації (Header) -->
+    <!-- Верхня панель навігації (Header) з мобільним бургер-меню -->
     <header class="nx-header">
         <div class="nx-container nx-nav-wrapper">
             <a href="lab5.html" class="nx-logo">
@@ -25,17 +25,27 @@
                 <span class="nx-logo-text">Nexcent</span>
             </a>
 
-            <nav class="nx-nav">
-                <a href="#home" class="active">Home</a>
-                <a href="#features">Service</a>
-                <a href="#stats">Feature</a>
-                <a href="#cta">Product</a>
-                <a href="../index.html" class="nx-site-return">← На головну сайту</a>
-            </nav>
+            <!-- Перемикач мобільного меню на чистому CSS -->
+            <input type="checkbox" id="mobile-menu-toggle" class="nx-menu-checkbox">
+            <label for="mobile-menu-toggle" class="nx-burger-btn" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
 
-            <div class="nx-auth-btns">
-                <a href="#cta" class="nx-btn-text">Login</a>
-                <a href="#cta" class="nx-btn-primary">Sign up</a>
+            <div class="nx-nav-collapse">
+                <nav class="nx-nav">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#features">Service</a>
+                    <a href="#stats">Feature</a>
+                    <a href="#cta">Product</a>
+                    <a href="../index.html" class="nx-site-return">← На головну сайту</a>
+                </nav>
+
+                <div class="nx-auth-btns">
+                    <a href="#cta" class="nx-btn-text">Login</a>
+                    <a href="#cta" class="nx-btn-primary">Sign up</a>
+                </div>
             </div>
         </div>
     </header>
@@ -166,48 +176,4 @@
         <!-- СЕКЦІЯ ЗАКЛИКУ ДО ДІЇ (CTA) -->
         <section id="cta" class="nx-cta">
             <div class="nx-container">
-                <h2>Pellentesque suscipit <br>fringilla libero eu.</h2>
-                <a href="#home" class="nx-btn-primary nx-btn-lg">Get a Demo →</a>
-            </div>
-        </section>
-    </main>
-
-    <!-- ФУТЕР -->
-    <footer class="nx-footer">
-        <div class="nx-container nx-footer-grid">
-            <div class="nx-footer-brand">
-                <div class="nx-logo light">
-                    <span class="nx-logo-mark">▲</span>
-                    <span class="nx-logo-text">Nexcent</span>
-                </div>
-                <p>Copyright © 2026 Nexcent ltd. <br>Виконав: Максименко Ярослав (КІД-42)</p>
-            </div>
-
-            <div class="nx-footer-links">
-                <h4>Company</h4>
-                <a href="#home">About us</a>
-                <a href="#features">Blog</a>
-                <a href="#stats">Contact us</a>
-                <a href="#cta">Pricing</a>
-            </div>
-
-            <div class="nx-footer-links">
-                <h4>Support</h4>
-                <a href="#home">Help center</a>
-                <a href="#features">Terms of service</a>
-                <a href="#stats">Legal</a>
-                <a href="#cta">Privacy policy</a>
-            </div>
-
-            <div class="nx-footer-subscribe">
-                <h4>Stay up to date</h4>
-                <form class="nx-sub-form" action="#">
-                    <input type="email" placeholder="Your email address" required>
-                    <button type="submit" title="Send">➤</button>
-                </form>
-            </div>
-        </div>
-    </footer>
-
-</body>
-</html>
+                <h2>Pellentesque suscipit <br>fring
