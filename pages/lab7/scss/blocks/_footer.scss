@@ -1,0 +1,48 @@
+@use '../variables' as *;
+
+.footer {
+    background-color: $color-dark;
+    color: $color-white;
+    padding: $spacing-lg 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr 1fr;
+        gap: $spacing-lg;
+    }
+
+    &__copy {
+        margin-top: 16px;
+        font-size: 0.875rem;
+        color: #cfd8dc;
+        line-height: 1.6;
+    }
+
+    &__heading {
+        font-size: 1.05rem;
+        margin-bottom: 14px;
+    }
+
+    &__list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__link {
+        text-decoration: none;
+        color: #cfd8dc;
+        font-size: 0.9rem;
+        transition: color $transition-base;
+
+        &:hover {
+            color: $color-primary;
+        }
+    }
+
+    &__text {
+        color: #cfd8dc;
+        font-size: 0.9rem;
+    }
+}
