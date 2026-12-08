@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №4 — Fullsize клавіатура (CSS Grid)</title>
+    <!-- Підключення кастомного шрифту з Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/practical4.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <h1>Практична робота №4: Fullsize Клавіатура (CSS Grid)</h1>
+            <a href="../index.html" class="back-btn">← На головну сайту</a>
+        </div>
+    </header>
+
+    <main class="workspace">
+        <p class="hint">Наведіть курсор або натисніть на будь-яку клавішу, щоб перевірити стани (:hover, :active, :focus)</p>
+
+        <div class="keyboard-wrapper">
+            <!-- Декоративний кабель клавіатури -->
+            <div class="keyboard-cable"></div>
+
+            <!-- Корпус Fullsize клавіатури на CSS Grid -->
+            <div class="keyboard">
+                
+                <!-- ВЕРХНЯ ПАНЕЛЬ: Esc, F1-F12, PrintScr/Scroll/Pause, LED-індикатори -->
+                <div class="kb-top-row">
+                    <button class="key">Esc</button>
+                    
+                    <div class="f-group">
+                        <button class="key">F1</button>
+                        <button class="key">F2</button>
+                        <button class="key">F3</button>
+                        <button class="key">F4</button>
+                    </div>
+
+                    <div class="f-group">
+                        <button class="key">F5</button>
+                        <button class="key">F6</button>
+                        <button class="key">F7</button>
+                        <button class="key">F8</button>
+                    </div>
+
+                    <div class="f-group">
+                        <button class="key">F9</button>
+                        <button class="key">F10</button>
+                        <button class="key">F11</button>
+                        <button class="key">F12</button>
+                    </div>
+
+                    <div class="sys-group">
+                        <button class="key small-text">PrtSc<br>SysRq</button>
+                        <button class="key small-text">Scroll<br>Lock</button>
+                        <button class="key small-text">Pause<br>Break</button>
+                    </div>
+
+                    <div class="led-panel">
+                        <div class="led-item"><span>1</span><i class="led active-led"></i></div>
+                        <div class="led-item"><span>A</span><i class="led"></i></div>
+                        <div class="led-item"><span>↓</span><i class="led"></i></div>
+                    </div>
+                </div>
+
+                <!-- ОСНОВНИЙ БЛОК КЛАВІШ (Main Alphanumeric Block) -->
+                <div class="kb-main">
+                    <!-- Ряд 1: Цифри -->
+                    <button class="key">~<br>`</button>
+                    <button class="key">!<br>1</button>
+                    <button class="key">@<br>2</button>
+                    <button class="key">#<br>3</button>
+                    <button class="key">$<br>4</button>
+                    <button class="key">%<br>5</button>
+                    <button class="key">^<br>6</button>
+                    <button class="key">&amp;<br>7</button>
+                    <button class="key">*<br>8</button>
+                    <button class="key">(<br>9</button>
+                    <button class="key">)<br>0</button>
+                    <button class="key">_<br>-</button>
+                    <button class="key">+<br>=</button>
+                    <button class="key key-backspace">← Backspace</button>
+
+                    <!-- Ряд 2: QWERTY -->
+                    <button class="key key-tab">Tab ⇄</button>
+                    <button class="key">Q</button>
+                    <button class="key">W</button>
+                    <button class="key">E</button>
+                    <button class="key">R</button>
+                    <button class="key">T</button>
+                    <button class="key">Y</button>
+                    <button class="key">U</button>
+                    <button class="key">I</button>
+                    <button class="key">O</button>
+                    <button class="key">P</button>
+                    <button class="key">{<br>[</button>
+                    <button class="key">}<br>]</button>
+                    <button class="key key-backslash">|<br>\</button>
+
+                    <!-- Ряд 3: ASDF -->
+                    <button class="key key-caps">Caps Lock</button>
+                    <button class="key">A</button>
+                    <button class="key">S</button>
+                    <button class="key">D</button>
+                    <button class="key">F</button>
+                    <button class="key">G</button>
+                    <button class="key">H</button>
+                    <button class="key">J</button>
+                    <button class="key">K</button>
+                    <button class="key">L</button>
+                    <button class="key">:<br>;</button>
+                    <button class="key">"<br>'</button>
+                    <button class="key key-enter">Enter ↵</button>
+
+                    <!-- Ряд 4: ZXCV -->
+                    <button class="key key-lshift">⇧ Shift</button>
+                    <button class="key">Z</button>
+                    <button class="key">X</button>
+                    <button class="key">C</button>
+                    <button class="key">V</button>
+                    <button class="key">B</button>
+                    <button class="key">N</button>
+                    <button class="key">M</button>
+                    <button class="key">&lt;<br>,</button>
+                    <button class="key">&gt;<br>.</button>
+                    <button class="key">?<br>/</button>
+                    <button class="key key-rshift">⇧ Shift</button>
+
+                    <!-- Ряд 5: Нижній модифікаторний -->
+                    <button class="key key-mod">Ctrl</button>
+                    <button class="key key-mod">Win</button>
+                    <button class="key key-mod">Alt</button>
+                    <button class="key key-space"></button>
+                    <button class="key key-mod">Alt Gr</button>
+                    <button class="key key-mod">Fn</button>
+                    <button class="key key-mod">Menu</button>
+                    <button class="key key-mod">Ctrl</button>
+                </div>
+
+                <!-- БЛОК НАВІГАЦІЇ ТА СТРІЛОК -->
+                <div class="kb-nav">
+                    <div class="nav-top-grid">
+                        <button class="key small-text">Ins</button>
+                        <button class="key small-text">Home</button>
+                        <button class="key small-text">PgUp</button>
+                        <button class="key small-text">Del</button>
+                        <button class="key small-text">End</button>
+                        <button class="key small-text">PgDn</button>
+                    </div>
+
+                    <div class="arrows-grid">
+                        <button class="key arrow-up">↑</button>
+                        <button class="key arrow-left">←</button>
+                        <button class="key arrow-down">↓</button>
+                        <button class="key arrow-right">→</button>
+                    </div>
+                </div>
+
+                <!-- ЦИФРОВИЙ БЛОК (NUMPAD) -->
+                <div class="kb-numpad">
+                    <button class="key small-text">Num<br>Lock</button>
+                    <button class="key">/</button>
+                    <button class="key">*</button>
+                    <button class="key">-</button>
+
+                    <button class="key">7<br><small>Home</small></button>
+                    <button class="key">8<br><small>↑</small></button>
+                    <button class="key">9<br><small>PgUp</small></button>
+                    <button class="key key-num-plus">+</button>
+
+                    <button class="key">4<br><small>←</small></button>
+                    <button class="key">5</button>
+                    <button class="key">6<br><small>→</small></button>
+
+                    <button class="key">1<br><small>End</small></button>
+                    <button class="key">2<br><small>↓</small></button>
+                    <button class="key">3<br><small>PgDn</small></button>
+                    <button class="key key-num-enter">Enter</button>
+
+                    <button class="key key-num-zero">0<br><small>Ins</small></button>
+                    <button class="key">.<br><small>Del</small></button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="bottom-bar">
+        <p>&copy; 2026 Максименко Ярослав (Група КІД-42) | Практична робота №4</p>
+    </footer>
+
+</body>
+</html>
