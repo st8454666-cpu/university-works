@@ -1,88 +1,385 @@
-@use 'variables' as *;
-@use 'blocks/header';
-@use 'blocks/hero';
-@use 'blocks/features';
-@use 'blocks/footer';
-
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 .page {
-    font-family: $font-family-base;
-    font-size: $font-size-base;
-    line-height: $line-height-base;
-    color: $color-text-main;
-    background-color: $color-white;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4D4D4D;
+  background-color: #FFFFFF;
 }
 
 .container {
-    max-width: $container-max-width;
-    margin: 0 auto;
-    padding: 0 $container-padding;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
-// Блок: button
 .button {
-    display: inline-block;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.9rem;
-    padding: 10px 20px;
-    border-radius: $radius-sm;
-    border: 2px solid transparent;
-    cursor: pointer;
-    transition: all $transition-base;
-
-    &--primary {
-        background-color: $color-primary;
-        color: $color-white;
-
-        &:hover {
-            background-color: $color-primary-hover;
-        }
-    }
-
-    &--secondary {
-        background-color: $color-white;
-        color: $color-dark;
-        border-color: $color-border;
-
-        &:hover {
-            border-color: $color-primary;
-            color: $color-primary;
-        }
-    }
-
-    &--outline {
-        background-color: $color-primary-soft;
-        color: $color-primary-hover;
-
-        &:hover {
-            background-color: $color-primary;
-            color: $color-white;
-        }
-    }
-
-    &--large {
-        padding: 14px 30px;
-        font-size: 1rem;
-    }
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.button--primary {
+  background-color: #4CAF4F;
+  color: #FFFFFF;
+}
+.button--primary:hover {
+  background-color: #388E3B;
+}
+.button--secondary {
+  background-color: #FFFFFF;
+  color: #263238;
+  border-color: #E2E8F0;
+}
+.button--secondary:hover {
+  border-color: #4CAF4F;
+  color: #4CAF4F;
+}
+.button--outline {
+  background-color: #E8F5E9;
+  color: #388E3B;
+}
+.button--outline:hover {
+  background-color: #4CAF4F;
+  color: #FFFFFF;
+}
+.button--large {
+  padding: 14px 30px;
+  font-size: 1rem;
 }
 
-// Блок: badge
 .badge {
-    display: inline-block;
-    font-size: 0.8rem;
-    font-weight: 600;
-    padding: 6px 14px;
-    border-radius: 50px;
-    margin-bottom: $spacing-sm;
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+.badge--accent {
+  background-color: #E8F5E9;
+  color: #388E3B;
+}
 
-    &--accent {
-        background-color: $color-primary-soft;
-        color: $color-primary-hover;
-    }
+.header {
+  background-color: #F5F7FA;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #E2E8F0;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #263238;
+}
+.logo__mark {
+  color: #4CAF4F;
+  font-size: 1.5rem;
+}
+.logo__text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.logo--light {
+  color: #FFFFFF;
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.nav__link {
+  text-decoration: none;
+  color: #263238;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+.nav__link:hover, .nav__link--active {
+  color: #4CAF4F;
+  font-weight: 600;
+}
+
+.hero {
+  background-color: #F5F7FA;
+  padding: 72px 0;
+}
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+.hero__title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #263238;
+  margin-bottom: 12px;
+}
+.hero__title-accent {
+  display: block;
+  color: #4CAF4F;
+}
+.hero__description {
+  color: #717171;
+  margin-bottom: 24px;
+  max-width: 520px;
+}
+.hero__buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.code-card {
+  background-color: #263238;
+  color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 16px 32px rgba(38, 50, 56, 0.14);
+  overflow: hidden;
+}
+.code-card__header {
+  background-color: #1c2529;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.code-card__dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.code-card__dot--red {
+  background-color: #ef5350;
+}
+.code-card__dot--yellow {
+  background-color: #ffca28;
+}
+.code-card__dot--green {
+  background-color: #66bb6a;
+}
+.code-card__filename {
+  margin-left: auto;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.8rem;
+  color: #90a4ae;
+}
+.code-card__body {
+  padding: 24px;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+.code-card__var {
+  color: #81c784;
+}
+.code-card__line--comment {
+  color: #78909c;
+  margin-top: 8px;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.section-head__title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #263238;
+  margin-bottom: 8px;
+}
+.section-head__subtitle {
+  color: #717171;
+}
+
+.features {
+  padding: 72px 0;
+}
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  padding: 32px 24px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 16px rgba(38, 50, 56, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+.card--highlighted {
+  border-color: #4CAF4F;
+  background-color: #fafdfb;
+}
+.card__icon-box {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px auto;
+  background-color: #E8F5E9;
+  border-radius: 16px 4px 16px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+.card__icon-box--accent {
+  background-color: #4CAF4F;
+  color: #FFFFFF;
+}
+.card__title {
+  font-size: 1.35rem;
+  color: #263238;
+  margin-bottom: 10px;
+}
+.card__text {
+  font-size: 0.9rem;
+  color: #717171;
+}
+
+.stats {
+  background-color: #F5F7FA;
+  padding: 72px 0;
+}
+.stats__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+.stats__title {
+  font-size: 2.1rem;
+  color: #263238;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.stats__title-accent {
+  display: block;
+  color: #4CAF4F;
+}
+.stats__subtitle {
+  color: #717171;
+}
+.stats__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.stat-box__icon {
+  font-size: 1.9rem;
+}
+.stat-box__value {
+  display: block;
+  font-size: 1.5rem;
+  color: #263238;
+  line-height: 1.2;
+}
+.stat-box__label {
+  font-size: 0.88rem;
+  color: #717171;
+}
+
+.cta {
+  padding: 48px 0;
+  text-align: center;
+  border-top: 1px solid #E2E8F0;
+}
+.cta__title {
+  font-size: 2.25rem;
+  color: #263238;
+  margin-bottom: 24px;
+}
+
+.footer {
+  background-color: #263238;
+  color: #FFFFFF;
+  padding: 48px 0;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 48px;
+}
+.footer__copy {
+  margin-top: 16px;
+  font-size: 0.875rem;
+  color: #cfd8dc;
+  line-height: 1.6;
+}
+.footer__heading {
+  font-size: 1.05rem;
+  margin-bottom: 14px;
+}
+.footer__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer__link {
+  text-decoration: none;
+  color: #cfd8dc;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+.footer__link:hover {
+  color: #4CAF4F;
+}
+.footer__text {
+  color: #cfd8dc;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .hero__grid,
+  .stats__grid,
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
 }
