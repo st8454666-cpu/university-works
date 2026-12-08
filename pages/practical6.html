@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №6 — CSS Анімація спрайта (PokémonDB)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/practical6.css">
+</head>
+<body>
+
+    <header class="anim-header">
+        <div class="anim-header-inner">
+            <h1>Практична робота №6: CSS Анімація спрайта та фону</h1>
+            <a href="../index.html" class="back-btn">← На головну сайту</a>
+        </div>
+    </header>
+
+    <main class="anim-wrapper">
+        <!-- Чекбокси для керування станом CSS-анімації без JS -->
+        <input type="checkbox" id="toggle-pause" class="state-checkbox">
+        <input type="checkbox" id="toggle-turbo" class="state-checkbox">
+
+        <div class="arcade-frame">
+            <!-- Верхня панель керування -->
+            <div class="arcade-hud">
+                <div class="hud-title">
+                    <span class="badge-pkmn">#094 GENGAR</span>
+                    <span>NIGHT PATROL</span>
+                </div>
+
+                <div class="hud-controls">
+                    <label for="toggle-pause" class="ctrl-btn pause-label">
+                        <span class="txt-pause">⏸ Пауза</span>
+                        <span class="txt-play">▶ Старт</span>
+                    </label>
+                    <label for="toggle-turbo" class="ctrl-btn turbo-label">
+                        <span>⚡ Турбо-режим</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- АНІМОВАНА СЦЕНА -->
+            <div class="scene">
+                <!-- Шар 1: Циклічне нічне небо та мерехтливі зірки -->
+                <div class="sky-layer"></div>
+                <div class="stars-layer"></div>
+                <div class="moon"></div>
+
+                <!-- Шар 2: Рухомі хмари -->
+                <div class="clouds-layer">
+                    <div class="cloud c1"></div>
+                    <div class="cloud c2"></div>
+                    <div class="cloud c3"></div>
+                </div>
+
+                <!-- Шар 3: Дальні силуети гір (повільний паралакс) -->
+                <div class="mountains-layer"></div>
+
+                <!-- Шар 4: Земля та трава (швидкий паралакс) -->
+                <div class="ground-layer"></div>
+
+                <!-- Перешкода / Енергетична сфера (Shadow Ball) -->
+                <div class="shadow-orb"></div>
+
+                <!-- ПЕРСОНАЖ: Спрайт Gengar із PokémonDB -->
+                <div class="character-container">
+                    <div class="gengar-sprite"></div>
+                    <div class="character-shadow"></div>
+                </div>
+            </div>
+
+            <!-- Опис реалізованих CSS-ефектів -->
+            <div class="arcade-footer">
+                <p><strong>Джерело спрайта:</strong> PokémonDB (Black &amp; White Animated Sprite Sheet) | <strong>Технології:</strong> Pure CSS <code>@keyframes</code>, <code>transform</code>, <code>background-position</code>, Parallax.</p>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
