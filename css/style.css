@@ -276,3 +276,104 @@ footer a:hover {
 .btn-submit:hover {
     background-color: #2980b9;
 }
+
+/* Стилі для Практичної роботи №2 (Стилізована веб-форма) */
+.styled-form {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #f8fafc;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px 30px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.35);
+    position: relative;
+    margin: 25px auto;
+}
+
+.form-badge {
+    position: absolute;
+    top: -12px;
+    right: 24px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(56, 189, 248, 0.4);
+}
+
+.form-title {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 22px;
+    color: #38bdf8;
+    letter-spacing: 0.5px;
+}
+
+.styled-group {
+    margin-bottom: 16px;
+}
+
+.styled-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #cbd5e1;
+}
+
+.styled-form input[type="text"],
+.styled-form input[type="email"],
+.styled-form input[type="password"],
+.styled-form input[type="date"],
+.styled-form select {
+    width: 100%;
+    padding: 11px 14px;
+    background-color: #334155;
+    color: #ffffff;
+    border: 2px solid #475569;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.styled-form input::placeholder {
+    color: #94a3b8;
+}
+
+.styled-form input:focus,
+.styled-form select:focus {
+    outline: none;
+    border-color: #38bdf8;
+    background-color: #1e293b;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+.styled-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.styled-btn:hover {
+    background-color: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+.styled-btn:active {
+    transform: translateY(0);
+}
