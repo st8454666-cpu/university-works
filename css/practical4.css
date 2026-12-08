@@ -1,0 +1,320 @@
+/* Базові налаштування та кастомний шрифт */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #e2e8f0;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Верхня панель */
+.top-bar {
+    background-color: #1e293b;
+    color: #f8fafc;
+    padding: 16px 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.top-bar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.top-bar h1 {
+    font-size: 1.2rem;
+}
+
+.back-btn {
+    text-decoration: none;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #7dd3fc;
+}
+
+/* Робоча область */
+.workspace {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+    overflow-x: auto;
+}
+
+.hint {
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+    color: #475569;
+    text-align: center;
+}
+
+.keyboard-wrapper {
+    position: relative;
+    padding-top: 25px;
+}
+
+/* Декоративний кабель клавіатури */
+.keyboard-cable {
+    width: 12px;
+    height: 32px;
+    background: linear-gradient(90deg, #475569, #94a3b8, #475569);
+    margin: 0 auto;
+    border-radius: 6px 6px 0 0;
+}
+
+/* ===================================================
+   1. ГОЛОВНА СІТКА КЛАВІАТУРИ (CSS GRID)
+   =================================================== */
+.keyboard {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto;
+    gap: 18px 16px;
+    background: linear-gradient(180deg, #94a3b8 0%, #64748b 100%);
+    padding: 22px;
+    border-radius: 18px;
+    border: 3px solid #475569;
+    box-shadow: 
+        0 20px 40px rgba(15, 23, 42, 0.35),
+        inset 0 2px 3px rgba(255, 255, 255, 0.4);
+}
+
+/* Верхня панель (F-клавіші + індикатори) на весь рядок */
+.kb-top-row {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 48px repeat(3, auto) auto 1fr;
+    align-items: center;
+    gap: 18px;
+    background-color: #cbd5e1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 2px solid #64748b;
+}
+
+.f-group {
+    display: grid;
+    grid-template-columns: repeat(4, 46px);
+    gap: 6px;
+}
+
+.sys-group {
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    gap: 6px;
+}
+
+/* LED індикатори */
+.led-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 28px);
+    justify-content: end;
+    gap: 10px;
+    padding-right: 8px;
+}
+
+.led-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #334155;
+}
+
+.led {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #64748b;
+    border: 1px solid #334155;
+}
+
+.active-led {
+    background-color: #facc15;
+    box-shadow: 0 0 8px #facc15;
+}
+
+/* ===================================================
+   2. ОСНОВНИЙ БЛОК КЛАВІШ (30 колонок для точних пропорцій)
+   =================================================== */
+.kb-main {
+    display: grid;
+    grid-template-columns: repeat(30, 22px);
+    grid-auto-rows: 48px;
+    gap: 6px;
+    background-color: #475569;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Стандартна клавіша займає 2 колонки (44px + 6px gap) */
+.kb-main .key {
+    grid-column: span 2;
+}
+
+/* Широкі клавіші */
+.key-backspace { grid-column: span 4 !important; }
+.key-tab       { grid-column: span 3 !important; }
+.key-backslash { grid-column: span 3 !important; }
+.key-caps      { grid-column: span 4 !important; }
+.key-enter     { grid-column: span 4 !important; }
+.key-lshift    { grid-column: span 5 !important; }
+.key-rshift    { grid-column: span 5 !important; }
+.key-mod       { grid-column: span 3 !important; }
+.key-space     { grid-column: span 12 !important; }
+
+/* ===================================================
+   3. БЛОК НАВІГАЦІЇ ТА СТРІЛОК
+   =================================================== */
+.kb-nav {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    align-content: space-between;
+}
+
+.nav-top-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    grid-auto-rows: 48px;
+    gap: 6px;
+    background-color: #475569;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.arrows-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    grid-template-rows: repeat(2, 48px);
+    gap: 6px;
+    background-color: #475569;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.arrow-up    { grid-column: 2; grid-row: 1; }
+.arrow-left  { grid-column: 1; grid-row: 2; }
+.arrow-down  { grid-column: 2; grid-row: 2; }
+.arrow-right { grid-column: 3; grid-row: 2; }
+
+/* ===================================================
+   4. ЦИФРОВИЙ БЛОК (NUMPAD)
+   =================================================== */
+.kb-numpad {
+    display: grid;
+    grid-template-columns: repeat(4, 46px);
+    grid-auto-rows: 48px;
+    gap: 6px;
+    background-color: #475569;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.key-num-plus {
+    grid-column: 4;
+    grid-row: 2 / span 2;
+}
+
+.key-num-enter {
+    grid-column: 4;
+    grid-row: 4 / span 2;
+}
+
+.key-num-zero {
+    grid-column: 1 / span 2;
+}
+
+/* ===================================================
+   5. СТИЛІЗАЦІЯ КЛАВІШ, ТІНІ ТА СТАНИ (:hover, :active, :focus)
+   =================================================== */
+.key {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #1e293b;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    user-select: none;
+
+    /* Об'ємна тінь клавіші */
+    box-shadow: 
+        0 4px 0 #64748b,
+        0 6px 8px rgba(0, 0, 0, 0.35);
+    transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.key small {
+    font-size: 0.6rem;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.small-text {
+    font-size: 0.65rem;
+}
+
+/* Стан 1: Наведення курсора (:hover) */
+.key:hover {
+    background: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 100%);
+    color: #0369a1;
+    border-color: #38bdf8;
+    box-shadow: 
+        0 4px 0 #0284c7,
+        0 6px 12px rgba(56, 189, 248, 0.45);
+}
+
+/* Стан 2: Фізичне натискання клавіші (:active) */
+.key:active {
+    transform: translateY(3px);
+    background: #38bdf8;
+    color: #0f172a;
+    box-shadow: 
+        0 1px 0 #0369a1,
+        0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Стан 3: Фокус після натискання (:focus) */
+.key:focus {
+    outline: 2px solid #facc15;
+    outline-offset: -2px;
+}
+
+/* Футер */
+.bottom-bar {
+    background-color: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.85rem;
+}
